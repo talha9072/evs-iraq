@@ -12,7 +12,7 @@
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.31.0",
     "marked": "^18.0.5",
-    "next": "16.1.0",
+    "next": "16.5.1",
     "parse5": "^8.0.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -21,7 +21,7 @@
     "@netlify/plugin-nextjs": "^5.15.12",
     "@tailwindcss/postcss": "^4.3.3",
     "eslint": "^9",
-    "eslint-config-next": "16.1.0",
+    "eslint-config-next": "16.5.1",
     "postcss": "^8.5.26",
     "tailwindcss": "^4.3.3"
   }
