@@ -50,7 +50,7 @@ const COPY = {
        defensible version is what the centre is built for, which is also the
        more useful sentence. */
     introBody: "EVS centres cover electric vehicles from routine maintenance to specialist repair, and are built for high-voltage battery work that very few independent workshops are equipped for. The programming side — software updates and region coding, particularly on imported cars — is part of the same job.",
-    listHeading: "We combine expert knowledge with state-of-the-art facilities to consistently deliver top-quality results.",
+    listHeading: "Specialist knowledge and dedicated EV tooling, brought to one workshop.",
     closing: "Leading the global transition to sustainable electric mobility",
     taglines: [
       "Embrace the electric revolution.",
@@ -70,8 +70,8 @@ const COPY = {
     },
     {
       icon: MapPin,
-      title: "Conversion to GCC Specifications",
-      text: "Custom modifications to ensure electric vehicles meet GCC regional standards and regulations.",
+      title: "Conversion to Iraqi Specification",
+      text: "Custom modifications to ensure electric vehicles meet Iraqi standards and regulations.",
     },
     {
       icon: Battery,
@@ -134,8 +134,8 @@ const COPY = {
     },
     {
       icon: MapPin,
-      title: "التحويل إلى مواصفات دول مجلس التعاون الخليجي",
-      text: "تعديلات مخصصة لضمان توافق المركبات الكهربائية مع المعايير واللوائح الإقليمية لدول مجلس التعاون الخليجي.",
+      title: "التحويل إلى المواصفة العراقية",
+      text: "تعديلات مخصصة لضمان توافق المركبات الكهربائية مع المعايير واللوائح المحلية.",
     },
     {
       icon: Battery,

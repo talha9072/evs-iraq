@@ -279,7 +279,7 @@ export default function LaunchContact({ locale = "en" }) {
 
           <div className="mt-10 flex flex-wrap gap-4">
             <a href={localePath(locale, "ev-car-brands")} className="evs-btn evs-btn-secondary">
-              {base === "ar" ? "العلامات التي نخدمها" : "Brands we service"}
+              {base === "ar" ? "العلامات التي سنخدمها" : "Brands we will cover"}
             </a>
             <a href={localePath(locale, "franchise")} className="evs-btn evs-btn-secondary">
               {base === "ar" ? "الامتياز في العراق" : "Franchise in Iraq"}

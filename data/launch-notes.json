@@ -4,7 +4,7 @@
   "brand:byd": {
     "en": {
       "heading": "BYD in Iraq",
-      "body": "BYD arrives here through importers rather than a factory dealer network, which changes what servicing one involves. The DM-i cars in particular are plug-in hybrids, not electric cars — they carry a petrol engine with its own oil, filters and plugs alongside the high-voltage system, and owners who budgeted for electric running costs are regularly caught out by the engine half.",
+      "body": "Many BYDs here arrived through independent importers rather than the distributor channel, which changes what servicing one involves. The DM-i cars in particular are plug-in hybrids, not electric cars — they carry a petrol engine with its own oil, filters and plugs alongside the high-voltage system, and owners who budgeted for electric running costs are regularly caught out by the engine half.",
       "points": [
         "DM-i models need engine servicing as well as battery work — two maintenance schedules, not one",
         "Imported cars often need region coding before maps, apps and connected features behave",
@@ -13,7 +13,7 @@
     },
     "ar": {
       "heading": "بي واي دي في العراق",
-      "body": "تصل بي واي دي إلى العراق عبر المستوردين لا عبر شبكة وكالات للمصنّع، وهذا يغيّر ما تعنيه صيانتها. وطرازات DM-i تحديداً هجينة قابلة للشحن لا كهربائية بالكامل — فيها محرك بنزين بزيته وفلاتره وشمعاته إلى جانب نظام الجهد العالي، والمالكون الذين حسبوا تكاليف سيارة كهربائية يفاجَؤون بشق المحرك باستمرار.",
+      "body": "دخل كثير من سيارات بي واي دي هنا عبر مستوردين مستقلين لا عبر قناة الوكيل، وهذا يغيّر ما تعنيه صيانتها. وطرازات DM-i تحديداً هجينة قابلة للشحن لا كهربائية بالكامل — فيها محرك بنزين بزيته وفلاتره وشمعاته إلى جانب نظام الجهد العالي، والمالكون الذين حسبوا تكاليف سيارة كهربائية يفاجَؤون بشق المحرك باستمرار.",
       "points": [
         "طرازات DM-i تحتاج صيانة محرك إضافة إلى أعمال البطارية — جدولان للصيانة لا جدول واحد",
         "السيارات المستوردة تحتاج غالباً ضبط الإقليم قبل أن تعمل الخرائط والتطبيقات والخدمات المتصلة",
@@ -111,7 +111,7 @@
       "heading": "High-voltage work in Baghdad",
       "body": "Two things make battery and electrical work different in Iraq. The first is heat: sustained 50°C ambient loads a pack harder than fast charging ever does. The second is how the car gets charged — a neighbourhood generator does not hold a clean voltage or frequency, and the onboard charger is the component that absorbs the difference.",
       "points": [
-        "Onboard chargers fail early on cars charged mostly from generators — it is the first expensive fault here",
+        "We expect onboard chargers to be the first expensive fault on cars charged mostly from generators",
         "Thermal management, not charge rate, is what decides pack life in an Iraqi summer",
         "A 12-volt battery lasts far less here than its rated life, and a flat one looks exactly like a dead car"
       ]
@@ -120,7 +120,7 @@
       "heading": "أعمال الجهد العالي في بغداد",
       "body": "أمران يجعلان أعمال البطارية والكهرباء مختلفة في العراق. الأول الحرارة: فحمل محيط مستمر عند خمسين درجة يُجهد البطارية أكثر مما يفعل الشحن السريع إطلاقاً. والثاني طريقة شحن السيارة — فمولّدة الحي لا تثبّت جهداً ولا تردداً، والشاحن الداخلي هو ما يمتص الفرق.",
       "points": [
-        "الشواحن الداخلية تتعطل مبكراً في السيارات المشحونة من المولّدات غالباً — وهو أول عطل مكلف هنا",
+        "نتوقع أن يكون الشاحن الداخلي أول عطل مكلف في السيارات المشحونة من المولّدات غالباً",
         "إدارة الحرارة لا معدل الشحن هي ما يحدد عمر البطارية في صيف العراق",
         "بطارية 12 فولت تعيش هنا أقل بكثير من عمرها المقدّر، والفارغة منها تبدو تماماً كسيارة ميتة"
       ]
@@ -151,7 +151,7 @@
   "service:services/battery-electrical/battery-health-thermal-management": {
     "en": {
       "heading": "Why this test matters more in Iraq",
-      "body": "Basra holds Iraq's recorded high above 53°C and Baghdad has reached 52°C. A cooling circuit running at eighty per cent of its design throws no warning light and no fault code — it simply ages the pack, and the owner discovers it three years later as range that never comes back.",
+      "body": "Basra holds Iraq's recorded high at 53.9°C and Baghdad has reached nearly 52°C. A cooling circuit running at eighty per cent of its design throws no warning light and no fault code — it simply ages the pack, and the owner discovers it three years later as range that never comes back.",
       "points": [
         "State of health is a measurement, not an estimate from the dashboard percentage",
         "Coolant condition and pump flow are the parts that quietly degrade in this climate",
@@ -160,7 +160,7 @@
     },
     "ar": {
       "heading": "لماذا يهم هذا الفحص في العراق أكثر",
-      "body": "تحمل البصرة أعلى درجة مسجلة في العراق فوق 53 درجة، وبلغت بغداد 52. ودارة تبريد تعمل بثمانين بالمئة من تصميمها لا تُشعل مؤشر تحذير ولا تُسجّل عطلاً — إنما تُشيخ البطارية فحسب، ويكتشف المالك ذلك بعد ثلاث سنوات على شكل مدى لا يعود.",
+      "body": "تحمل البصرة أعلى درجة مسجلة في العراق عند 53.9 درجة، وبلغت بغداد نحو 52. ودارة تبريد تعمل بثمانين بالمئة من تصميمها لا تُشعل مؤشر تحذير ولا تُسجّل عطلاً — إنما تُشيخ البطارية فحسب، ويكتشف المالك ذلك بعد ثلاث سنوات على شكل مدى لا يعود.",
       "points": [
         "صحة البطارية قياس، لا تقدير من نسبة لوحة العدادات",
         "حالة سائل التبريد وتدفق المضخة هما ما يتدهور بصمت في هذا المناخ",
@@ -258,7 +258,7 @@
   "default:service": {
     "en": {
       "heading": "This service in Iraq",
-      "body": "Two conditions shape almost every job in Baghdad. Heat — 50°C is an ordinary July afternoon and it loads cooling, rubber, fluids and batteries harder than the odometer suggests. And an unsteady supply, which means cars here are charged and powered in ways the manufacturer's service schedule never anticipated.",
+      "body": "Two conditions shape almost every job in Baghdad. Heat — July afternoons sit in the mid-40s and pass 50°C in most summers, and that loads cooling, rubber, fluids and batteries harder than the odometer suggests. And an unsteady supply, which means cars here are charged and powered in ways the manufacturer's service schedule never anticipated.",
       "points": [
         "Service intervals validated in milder markets are optimistic at Iraqi temperatures",
         "Dust and heat together shorten the life of filters, condensers and coolant",
@@ -267,7 +267,7 @@
     },
     "ar": {
       "heading": "هذه الخدمة في العراق",
-      "body": "ظرفان يحكمان كل عمل تقريباً في بغداد. الحرارة — فخمسون درجة ظهيرة تموز اعتيادية، وهي تُجهد التبريد والمطاط والسوائل والبطاريات أكثر مما يوحي عدّاد المسافة. وعدم استقرار التغذية، ما يعني أن السيارات هنا تُشحن وتُغذّى بطرق لم يتوقعها جدول صيانة المصنّع.",
+      "body": "ظرفان يحكمان كل عمل تقريباً في بغداد. الحرارة — فظهيرة تموز تدور حول منتصف الأربعينات وتتجاوز الخمسين في معظم الأصياف، وهي تُجهد التبريد والمطاط والسوائل والبطاريات أكثر مما يوحي عدّاد المسافة. وعدم استقرار التغذية، ما يعني أن السيارات هنا تُشحن وتُغذّى بطرق لم يتوقعها جدول صيانة المصنّع.",
       "points": [
         "فترات الصيانة المعتمدة في أسواق أرحم متفائلة عند درجات حرارة العراق",
         "الغبار والحرارة معاً يقصّران عمر الفلاتر والمكثفات وسائل التبريد",

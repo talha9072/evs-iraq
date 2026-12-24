@@ -4,12 +4,12 @@
     "brand": {
       "en": {
         "eyebrow": "What we see",
-        "heading": "The faults that bring these cars in",
-        "intro": "Four patterns account for most of the work on electrified cars in Iraq. None is exotic, and the first is specific to how cars are charged here.",
+        "heading": "The faults we expect to see here",
+        "intro": "Four patterns account for most of the work on electrified cars in markets like this one, and EVS workshops elsewhere see all four. None is exotic, and the first is specific to how cars are charged here.",
         "items": [
           {
             "title": "Charging has got slower, or stops",
-            "body": "The onboard charger, usually - not the battery. Charging off a generator that drifts in voltage and frequency cooks it over time, and this is the most Iraqi fault on the list."
+            "body": "Most likely the onboard charger rather than the battery. A generator that drifts in voltage and frequency makes a charger derate and run hot, and repeated hot cycling is the plausible route to an early failure. It is the fault we expect to be most particular to Iraq."
           },
           {
             "title": "The car is completely dead",
@@ -27,12 +27,12 @@
       },
       "ar": {
         "eyebrow": "ما نراه",
-        "heading": "الأعطال التي تُحضر هذه السيارات إلينا",
-        "intro": "أربعة أنماط تمثل معظم العمل على السيارات الكهربائية في العراق. لا شيء منها غريب، والأول خاص بطريقة شحن السيارات هنا.",
+        "heading": "الأعطال التي نتوقع رؤيتها هنا",
+        "intro": "أربعة أنماط تمثل معظم العمل على السيارات الكهربائية في أسواق كهذه، وورش إي في إس في أماكن أخرى ترى الأربعة جميعاً. لا شيء منها غريب، والأول خاص بطريقة شحن السيارات هنا.",
         "items": [
           {
             "title": "صار الشحن أبطأ، أو يتوقف",
-            "body": "الشاحن الداخلي غالباً — لا البطارية. فالشحن من مولّدة يتذبذب جهدها وترددها يُنهكه مع الوقت، وهذا أكثر الأعطال عراقية في القائمة."
+            "body": "الشاحن الداخلي على الأرجح لا البطارية. فالمولّدة التي يتذبذب جهدها وترددها تجعل الشاحن يخفّض قدرته ويسخن، والتكرار الحراري طريق معقول لعطل مبكر. وهو العطل الذي نتوقعه الأكثر خصوصية بالعراق."
           },
           {
             "title": "السيارة ميتة تماماً",
@@ -52,8 +52,8 @@
     "service": {
       "en": {
         "eyebrow": "What we see",
-        "heading": "What usually turns out to be wrong",
-        "intro": "Four things account for most of what comes through the door on this side of the workshop in Iraq, and the order is not the one owners expect.",
+        "heading": "What it usually turns out to be",
+        "intro": "Four things account for most of what reaches this side of a workshop in markets like this one. The order is not the one owners expect.",
         "items": [
           {
             "title": "It is the supply, not the car",
@@ -76,7 +76,7 @@
       "ar": {
         "eyebrow": "ما نراه",
         "heading": "ما يتبيّن أنه العطل عادة",
-        "intro": "أربعة أمور تمثل معظم ما يصل إلى هذا الجانب من الورشة في العراق، وترتيبها ليس ما يتوقعه المالكون.",
+        "intro": "أربعة أمور تمثل معظم ما يصل إلى هذا الجانب من الورشة في أسواق كهذه. وترتيبها ليس ما يتوقعه المالكون.",
         "items": [
           {
             "title": "المشكلة في التغذية لا في السيارة",

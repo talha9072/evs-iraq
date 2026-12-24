@@ -22,7 +22,7 @@ const COPY = {
     eyebrow: "Franchise",
     heading: "Run an EVS centre in Iraq.",
     intro:
-      "EVS franchises specialist electric-vehicle workshops. Iraq is an open territory, and the case for it is unusual in the network: the cars are already here, almost none of them came with a dealer behind them, and there is very little independent high-voltage capability in the country to meet them.",
+      "EVS franchises specialist electric-vehicle workshops. Iraq is an open territory, and the case for it is unusual in the network: the cars are already here, a large share arrived through independent importers, and even the marques with appointed distributors have thin high-voltage aftersales coverage.",
     whyHeading: "Why Iraq, specifically",
     why: [
       {
@@ -31,7 +31,7 @@ const COPY = {
       },
       {
         title: "Hybrids, not just electrics, and that doubles the work",
-        body: "Iraq is one of the region's larger hybrid markets before it is an electric one. A hybrid carries a petrol engine AND a high-voltage battery — two maintenance schedules on one car. General garages take the engine half and miss the battery; EV-only shops do the reverse. Doing both is the position almost nobody holds here.",
+        body: "Iraq is a larger hybrid market than an electric one. A hybrid carries a petrol engine AND a high-voltage battery — two maintenance schedules on one car. General garages take the engine half and miss the battery; EV-only shops do the reverse. Doing both is the position almost nobody holds here.",
       },
       {
         title: "A territory with room for more than one site",
@@ -39,7 +39,7 @@ const COPY = {
       },
       {
         title: "Heat and an unsteady grid both do the selling",
-        body: "Basra holds Iraq's recorded temperature high above 53°C and Baghdad has reached 52°C, so thermal degradation shows up years earlier than in the climates these cars were validated in. On top of that, charging from neighbourhood generators damages onboard chargers in a way that barely occurs elsewhere. Both are recurring, high-value diagnostic work a general garage cannot do.",
+        body: "Basra holds Iraq's recorded high at 53.9°C and Baghdad has reached nearly 52°C, so thermal degradation shows up years earlier than in the climates these cars were validated in. On top of that, charging from neighbourhood generators damages onboard chargers in a way that barely occurs elsewhere. Both are recurring, high-value diagnostic work a general garage cannot do.",
       },
     ],
     getHeading: "What a partner gets",
@@ -63,7 +63,7 @@ const COPY = {
     eyebrow: "الامتياز",
     heading: "أدِر مركز إي في إس في العراق.",
     intro:
-      "تمنح إي في إس امتيازات لورش متخصصة في صيانة السيارات الكهربائية. والعراق منطقة متاحة، وحجّته مختلفة عن غيره في الشبكة: السيارات موجودة فعلاً، ولم يأتِ خلف معظمها وكيل، والقدرات المستقلة على التعامل مع الجهد العالي في البلد محدودة جداً.",
+      "تمنح إي في إس امتيازات لورش متخصصة في صيانة السيارات الكهربائية. والعراق منطقة متاحة، وحجّته مختلفة عن غيره في الشبكة: السيارات موجودة فعلاً، ودخل جزء كبير منها عبر مستوردين مستقلين، وحتى العلامات التي لها وكلاء معتمدون تغطيتها لما بعد البيع في الجهد العالي ضعيفة.",
     whyHeading: "لماذا العراق تحديداً",
     why: [
       {
@@ -72,7 +72,7 @@ const COPY = {
       },
       {
         title: "الهجينة لا الكهربائية وحدها، وهذا يضاعف العمل",
-        body: "العراق من أكبر أسواق الهجينة في المنطقة قبل أن يكون سوقاً كهربائية. والسيارة الهجينة تحمل محرك بنزين وبطارية جهد عالٍ معاً — جدولا صيانة في سيارة واحدة. والورش العامة تأخذ شق المحرك وتغفل البطارية، وورش الكهربائية وحدها تفعل العكس. والجمع بينهما موقع لا يشغله أحد تقريباً هنا.",
+        body: "العراق سوق هجينة أكبر منه سوقاً كهربائية. والسيارة الهجينة تحمل محرك بنزين وبطارية جهد عالٍ معاً — جدولا صيانة في سيارة واحدة. والورش العامة تأخذ شق المحرك وتغفل البطارية، وورش الكهربائية وحدها تفعل العكس. والجمع بينهما موقع لا يشغله أحد تقريباً هنا.",
       },
       {
         title: "منطقة تتسع لأكثر من موقع",
@@ -80,7 +80,7 @@ const COPY = {
       },
       {
         title: "الحرارة والشبكة غير المستقرة كلتاهما تبيعان",
-        body: "تحمل البصرة أعلى درجة حرارة مسجلة في العراق فوق 53 درجة، وبلغت بغداد 52، فيظهر التدهور الحراري أبكر بسنوات من المناخات التي اعتُمدت فيها هذه السيارات. يضاف إلى ذلك أن الشحن من مولّدات الأحياء يُتلف الشواحن الداخلية بصورة نادرة الحدوث في غير العراق. وكلاهما عمل تشخيصي متكرر وعالي القيمة لا تستطيعه ورشة عامة.",
+        body: "تحمل البصرة أعلى درجة حرارة مسجلة في العراق عند 53.9 درجة، وبلغت بغداد نحو 52، فيظهر التدهور الحراري أبكر بسنوات من المناخات التي اعتُمدت فيها هذه السيارات. يضاف إلى ذلك أن الشحن من مولّدات الأحياء يُتلف الشواحن الداخلية بصورة نادرة الحدوث في غير العراق. وكلاهما عمل تشخيصي متكرر وعالي القيمة لا تستطيعه ورشة عامة.",
       },
     ],
     getHeading: "ما يحصل عليه الشريك",

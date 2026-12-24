@@ -27,7 +27,11 @@ export const HUB_SEO = {
   en: {
     title: "EV Services in {{country_the}} | Repair, Battery, Body & Software",
     description:
-      "Trusted EV care since 2020. EVS operates expert electric vehicle service centers across {{country_the}} – {{areas}}.",
+      /* NOT "Trusted EV care since 2020" and NOT "operates ... centers". That
+         is the group's founding year and a plural of premises this country does
+         not have, and it was the SERP snippet for the second-most important
+         page on the site. */
+      "EVS is opening a specialist electric-vehicle workshop in {{city}}, {{country}} — high-voltage diagnostics, battery health, software and bodywork.",
     keywords:
       "EV service centre {{country}}, electric vehicle servicing {{city}}, EV repair services {{country}}, EV maintenance {{country}}, electric car workshop {{city}}, EVS {{country}} services",
   },
@@ -35,7 +39,7 @@ export const HUB_SEO = {
   ar: {
     title: "خدمات المركبات الكهربائية في {{city}} | صيانة وإصلاحات",
     description:
-      "تقدم إي في إس {{country}} خدمات متميزة للمركبات الكهربائية في {{city}}، تشمل الصيانة، الإصلاحات، الحلول البرمجية، وتشخيص البطاريات بفريق معتمد.",
+      "تفتتح إي في إس ورشة متخصصة في السيارات الكهربائية في {{city}}، {{country}} — تشخيص الجهد العالي، وصحة البطارية، والبرمجيات، وأعمال الهيكل.",
     keywords:
       "خدمات المركبات الكهربائية, صيانة المركبات الكهربائية {{city}}, إصلاحات المركبات الكهربائية, تشخيص السيارات الكهربائية, تشخيص بطاريات المركبات الكهربائية, حلول برمجية للمركبات الكهربائية, مركز خدمات المركبات الكهربائية {{city}}, خدمات إي في إس {{country}}",
   },

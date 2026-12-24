@@ -72,12 +72,12 @@ const COPY = {
   en: {
     heading: "Why Choose EVS?",
     expertise: {
-      title: "EV-Only Expertise",
-      text: "We focus on electric vehicles. Every service is built for EV systems.",
+      title: "EV and Hybrid Expertise",
+      text: "EVS specialises in electric and hybrid cars. Every service is built for high-voltage systems, not adapted to them.",
     },
     diagnostics: {
       title: "Advanced Diagnostics & Tools",
-      text: "We use cutting-edge EV software and insulated tools to handle issues safely and accurately.",
+      text: "The centre is being equipped with EV diagnostic software and insulated tools, so issues are handled safely and accurately.",
     },
     allInOne: {
       title: "All-in-One Service Center",
@@ -93,11 +93,11 @@ const COPY = {
     heading: "لماذا تختار إي في إس؟",
     expertise: {
       title: "خبرة متخصصة في المركبات الكهربائية",
-      text: "نركز على المركبات الكهربائية. كل خدمة مصممة خصيصًا لأنظمة المركبات الكهربائية.",
+      text: "نتخصص في السيارات الكهربائية والهجينة. وكل خدمة مبنية لأنظمة الجهد العالي لا مُكيَّفة لها.",
     },
     diagnostics: {
       title: "تشخيص وأدوات متقدمة",
-      text: "نستخدم برمجيات متطورة للمركبات الكهربائية وأدوات معزولة للتعامل مع المشكلات بأمان ودقة.",
+      text: "يُجهَّز المركز ببرمجيات تشخيص للمركبات الكهربائية وأدوات معزولة للتعامل مع المشكلات بأمان ودقة.",
     },
     allInOne: {
       title: "مركز خدمات شامل",

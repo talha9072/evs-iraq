@@ -32,8 +32,10 @@ const SERVICES = {
     "Navigation System and Mapping",
     "EV Software Updates",
     "EV Body Repair",
-    "EV Warranty Packages",
-    "EV Roadside Assistance",
+    /* "EV Warranty Packages" and "EV Roadside Assistance" were here and are
+       gone: neither exists among this deployment's 34 service leaves, so the
+       marquee was advertising two services with no page behind them. Put them
+       back when the pages exist. */
   ],
   ar: [
     "فحص صحة المركبة الكهربائية",
@@ -44,8 +46,6 @@ const SERVICES = {
     "نظام الملاحة والخرائط",
     "تحديثات برمجيات المركبات الكهربائية",
     "إصلاح هيكل المركبات الكهربائية",
-    "باقات ضمان المركبات الكهربائية",
-    "مساعدة الطريق للمركبات الكهربائية",
   ],
   bn: [
     "ইভি ভেহিকল হেলথ চেক",
