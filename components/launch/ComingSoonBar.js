@@ -40,7 +40,11 @@ export default function ComingSoonBar({ locale = "en" }) {
   return (
     <>
       {/* The fixed header reads this to sit below the bar rather than over it. */}
-      <style>{":root{--evs-notice-h:2.75rem}@media (max-width:640px){:root{--evs-notice-h:3.75rem}}"}</style>
+      {/* On a phone only the label and the link show. With the sentence as well the bar
+          grew to three lines and covered the menu button.
+          The second rule: contact, franchise, network and thank-you open with a plain
+          section instead of a tall hero, so it has to clear the fixed header itself. */}
+      <style>{":root{--evs-notice-h:2.75rem}@media (max-width:359px){:root{--evs-notice-h:4.25rem}}#__next>div>section.evs-section:first-child,#__next>div>section.evs-section-sm:first-child{padding-top:10.5rem}"}</style>
     <div
       dir={rtl ? "rtl" : "ltr"}
       role="status"
@@ -51,7 +55,7 @@ export default function ComingSoonBar({ locale = "en" }) {
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-brand-500" aria-hidden="true" />
           {t.label}
         </span>
-        <span className="text-content-secondary">{t.text}</span>
+        <span className="hidden text-content-secondary lg:inline">{t.text}</span>
         <a href={localePath(locale, "contact")} className="font-semibold text-brand-500 underline underline-offset-4">
           {t.cta}
         </a>

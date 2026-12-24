@@ -794,7 +794,7 @@ function MobileDrawer({ open, onClose, menus, home, contactHref, t, locale, foot
       />
 
       <div
-        className={`fixed inset-y-0 end-0 z-50 flex w-[min(24rem,88vw)] flex-col border-s border-line-subtle bg-surface-raised transition-transform duration-300 ease-out xl:hidden ${
+        className={`fixed top-[var(--evs-notice-h,0px)] bottom-0 end-0 z-50 flex w-[min(24rem,88vw)] flex-col border-s border-line-subtle bg-surface-raised transition-transform duration-300 ease-out xl:hidden ${
           open ? "translate-x-0" : "translate-x-full rtl:-translate-x-full"
         }`}
         role="dialog"
