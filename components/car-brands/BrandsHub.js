@@ -45,7 +45,11 @@ const COPY = {
   en: {
     introEyebrow: "Your One-Stop EV Solution",
     introTitle: "From routine maintenance to complex repairs",
-    introBody: "At EVS, we provide electric vehicle services ranging from routine maintenance to specialized repairs. We are the only regional center for high-voltage battery repairs and offer expert collision services. Our programming solutions include software updates and GPS adjustments, especially for imported vehicles, ensuring your EV stays in top condition.",
+    /* NOT "the only regional center". That is an unprovable superlative, and it
+       was being said by a centre with no premises and no customers. The
+       defensible version is what the centre is built for, which is also the
+       more useful sentence. */
+    introBody: "EVS centres cover electric vehicles from routine maintenance to specialist repair, and are built for high-voltage battery work that very few independent workshops are equipped for. The programming side — software updates and region coding, particularly on imported cars — is part of the same job.",
     listHeading: "We combine expert knowledge with state-of-the-art facilities to consistently deliver top-quality results.",
     closing: "Leading the global transition to sustainable electric mobility",
     taglines: [
@@ -109,7 +113,7 @@ const COPY = {
   ar: {
     introEyebrow: "حلك الشامل للمركبات الكهربائية",
     introTitle: "من الصيانة الدورية إلى الإصلاحات المعقدة",
-    introBody: "في إي في إس، نقدم خدمات المركبات الكهربائية التي تشمل الصيانة الدورية والإصلاحات المتخصصة. نحن المركز الإقليمي الوحيد لإصلاح البطاريات عالية الجهد ونقدم خدمات إصلاح الحوادث باحترافية. تشمل حلولنا البرمجية تحديثات البرمجيات وتعديلات نظام تحديد المواقع، خاصة للمركبات المستوردة، لضمان بقاء مركبتك الكهربائية في أفضل حالاتها.",
+    introBody: "في إي في إس، نقدم خدمات المركبات الكهربائية التي تشمل الصيانة الدورية والإصلاحات المتخصصة. ومراكز إي في إس مبنية لأعمال بطاريات الجهد العالي التي لا تملك تجهيزاتها إلا ورش مستقلة قليلة جداً. تشمل حلولنا البرمجية تحديثات البرمجيات وتعديلات نظام تحديد المواقع، خاصة للمركبات المستوردة، لضمان بقاء مركبتك الكهربائية في أفضل حالاتها.",
     listHeading: "نمزج بين المعرفة المتخصصة والمرافق الحديثة لتقديم نتائج عالية الجودة باستمرار.",
     closing: "نقود التحول العالمي نحو التنقل الكهربائي المستدام",
     taglines: [
