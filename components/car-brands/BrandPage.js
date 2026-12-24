@@ -132,7 +132,7 @@ export default function BrandPage({
         <section className="evs-shell evs-section">
           <Reveal className="mb-10 max-w-2xl md:mb-14">
             <h2 className="text-display-3">
-              {page.models_heading}
+              {page.models_heading?.replace(/\.$/, "")}
               <span className="text-brand-500">.</span>
             </h2>
           </Reveal>
@@ -201,7 +201,7 @@ export default function BrandPage({
 
             <Reveal from="end" delay={100} className="lg:col-span-6 xl:col-span-5 xl:col-start-8">
               <h2 className="text-display-3">
-                {page.about_title}
+                {page.about_title?.replace(/\.$/, "")}
                 <span className="text-brand-500">.</span>
               </h2>
               {/* Stored HTML, not plain text - the same field, and the same bug
@@ -223,7 +223,7 @@ export default function BrandPage({
       <CategoryGrid
         locale={locale}
         categories={serviceCategories}
-        heading={page.services_heading}
+        heading={page.services_heading?.replace(/\.$/, "")}
       />
 
       {/* ================= DOOSRE BRANDS =================

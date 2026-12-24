@@ -4,7 +4,7 @@
   "en": {
     "intro": {
       "eyebrow": "EV & hybrid service in Iraq",
-      "heading": "The hardest place in the region to own an electric car..",
+      "heading": "The hardest place in the region to own an electric car",
       "body": [
         "Iraq is importing electric and hybrid cars faster than it is building anywhere to fix them. A government Green Taxi initiative is pushing a phased shift to electric, customs and tax relief has brought landed prices down, and Chinese marques in particular are arriving in volume through importers rather than through factory dealer networks.",
         "What has not arrived is the workshop side. A car bought from an importer usually comes without a service contract, without local diagnostic coverage, and sometimes without the software region it needs. When something goes wrong with the high-voltage system there is very little independent capacity in the country able to open it safely.",
@@ -14,7 +14,7 @@
 
     "brands": {
       "eyebrow": "Brands",
-      "heading": "The cars we are set up for..",
+      "heading": "The cars we are set up for",
       "body": "Iraq is a hybrid market before it is an electric one — Toyota's conventional hybrids are widely held, and the plug-in hybrids on the road are mostly Chinese DM-i models. Alongside them, Chinese EVs arrive through importers and German and Korean models through the used trade. All three groups need things a general workshop cannot do.",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "All brands we will cover"
@@ -22,7 +22,7 @@
 
     "charging": {
       "eyebrow": "Charging",
-      "heading": "Charging in Iraq, honestly..",
+      "heading": "Charging in Iraq, honestly",
       "body": [
         "This is the part no brochure covers. Iraq's grid produced roughly 29 GW going into this summer against a peak demand usually put above 50 GW, and the Ministry of Electricity's own shortfall figures leave many households on a few hours of state power a day. In practice an EV in Baghdad charges from a neighbourhood generator for part of the week.",
         "That matters for the car, not just the convenience. A generator under load does not hold a clean 50 Hz at a steady voltage, and an onboard charger is the component that absorbs the difference. Sagging voltage and frequency drift make a charger run hot, throttle, or stop mid-session — and repeated hot cycling is what eventually kills it. That is the failure we expect to see most here — the charger rather than the battery — and it is the first thing we will check on a car charged this way."
@@ -36,7 +36,7 @@
 
     "areas": {
       "eyebrow": "Coverage",
-      "heading": "Baghdad first, and we will say why..",
+      "heading": "Baghdad first, and we will say why",
       "body": "Iraq is roughly 438,000 square kilometres. Basra is about 550 km from Baghdad and Erbil about 350 — so unlike a small Gulf market, one workshop does not serve the country, and we are not going to pretend otherwise. The Baghdad centre is the first, chosen because the capital is the largest city and the main point of entry, so it is where the volume is concentrated. Basra and Erbil are real and separate markets, and each would need its own site.",
       "list": [
         "Baghdad — the first centre, and where the volume is",
@@ -52,7 +52,7 @@
 
     "faqs": {
       "eyebrow": "Questions",
-      "heading": "Before you ask..",
+      "heading": "Before you ask",
       "items": [
         {
           "q": "Is EVS open in Iraq yet?",
@@ -85,7 +85,7 @@
   "ar": {
     "intro": {
       "eyebrow": "خدمة السيارات الكهربائية والهجينة في العراق",
-      "heading": "أصعب مكان في المنطقة لاقتناء سيارة كهربائية..",
+      "heading": "أصعب مكان في المنطقة لاقتناء سيارة كهربائية",
       "body": [
         "يستورد العراق سيارات كهربائية وهجينة بوتيرة أسرع من بناء ورش قادرة على إصلاحها. فمبادرة حكومية باسم «التاكسي الأخضر» تدفع نحو تحوّل تدريجي إلى الكهرباء، وخفّضت الإعفاءات الكمركية والضريبية الأسعار بعد التخليص، وتدخل العلامات الصينية خصوصاً بكميات عبر المستوردين لا عبر وكالات المصنّعين.",
         "ما لم يصل بعد هو الجانب الفني. فالسيارة المشتراة من مستورد تأتي غالباً بلا عقد صيانة، وبلا تغطية تشخيصية محلية، وأحياناً بلا إقليم البرمجة الذي تحتاجه. وعند حدوث خلل في نظام الجهد العالي، فالقدرة المستقلة على فتحه بأمان داخل البلد محدودة جداً.",
@@ -95,7 +95,7 @@
 
     "brands": {
       "eyebrow": "العلامات",
-      "heading": "السيارات التي نستعد لها..",
+      "heading": "السيارات التي نستعد لها",
       "body": "العراق سوق هجينة قبل أن يكون سوقاً كهربائية — فسيارات تويوتا الهجينة التقليدية منتشرة على نطاق واسع، والهجينة القابلة للشحن على الطرق معظمها طرازات DM-i صينية. وإلى جانبها تدخل السيارات الكهربائية الصينية عبر المستوردين، والألمانية والكورية عبر تجارة المستعمل. والمجموعات الثلاث تحتاج ما لا تستطيعه ورشة عامة.",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "كل العلامات التي سيغطيها المركز"
@@ -103,7 +103,7 @@
 
     "charging": {
       "eyebrow": "الشحن",
-      "heading": "الشحن في العراق، بصراحة..",
+      "heading": "الشحن في العراق، بصراحة",
       "body": [
         "هذا هو الجزء الذي لا يغطيه أي كتيّب. فالشبكة العراقية أنتجت نحو 29 غيغاواط مع دخول هذا الصيف مقابل ذروة طلب تُقدَّر بأكثر من 50 غيغاواط، وأرقام العجز لدى وزارة الكهرباء نفسها تترك بيوتاً كثيرة على ساعات قليلة من التيار الوطني يومياً. وعملياً تُشحن السيارة الكهربائية في بغداد من مولّدة الحي جزءاً من الأسبوع.",
         "وهذا يهم السيارة لا الراحة وحدها. فالمولّدة تحت الحمل لا تثبّت تردد 50 هرتز ولا تحافظ على جهد مستقر، والشاحن الداخلي هو ما يمتص الفرق. فهبوط الجهد وانحراف التردد يجعلان الشاحن يسخن أو يخفّض قدرته أو يتوقف في منتصف الشحن — والتكرار الحراري هو ما يقتله في النهاية. وهذا هو العطل الذي نتوقعه أكثر من غيره هنا — الشاحن الداخلي لا البطارية — وهو أول ما سنفحصه في سيارة تُشحن بهذه الطريقة."
@@ -117,7 +117,7 @@
 
     "areas": {
       "eyebrow": "التغطية",
-      "heading": "بغداد أولاً، وسنقول لماذا..",
+      "heading": "بغداد أولاً، وسنقول لماذا",
       "body": "مساحة العراق نحو 438 ألف كيلومتر مربع. البصرة تبعد عن بغداد زهاء 550 كيلومتراً وأربيل نحو 350 — فخلافاً لسوق خليجية صغيرة، لا تخدم ورشة واحدة البلد كله، ولن ندّعي غير ذلك. مركز بغداد هو الأول، واختير لأن العاصمة أكبر المدن وبوابة الدخول الرئيسية، فهي حيث يتركز الحجم. والبصرة وأربيل سوقان حقيقيتان منفصلتان، وكل منهما يحتاج موقعه الخاص.",
       "list": [
         "بغداد — المركز الأول، وحيث يتركز الحجم",
@@ -133,7 +133,7 @@
 
     "faqs": {
       "eyebrow": "أسئلة",
-      "heading": "قبل أن تسأل..",
+      "heading": "قبل أن تسأل",
       "items": [
         {
           "q": "هل افتُتح مركز إي في إس في العراق؟",
