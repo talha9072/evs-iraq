@@ -113,7 +113,7 @@
       "slug": "bangladesh",
       "code": "bd",
       "url": null,
-      "status": "planned",
+      "status": "coming_soon",
       "name": {
         "en": "Bangladesh",
         "ar": "بنغلاديش"
@@ -123,8 +123,8 @@
         "ar": "دكا"
       },
       "blurb": {
-        "en": "Planned.",
-        "ar": "قيد التخطيط."
+        "en": "Opening soon. The Dhaka centre is in preparation.",
+        "ar": "قريباً. مركز دكا قيد التجهيز."
       }
     }
   ],
