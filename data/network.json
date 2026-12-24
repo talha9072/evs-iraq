@@ -77,7 +77,7 @@
       "slug": "bahrain",
       "code": "bh",
       "url": "https://evsbah.com",
-      "status": "soon",
+      "status": "coming_soon",
       "name": {
         "en": "Bahrain",
         "ar": "البحرين"
@@ -95,7 +95,7 @@
       "slug": "iraq",
       "code": "iq",
       "url": null,
-      "status": "soon",
+      "status": "coming_soon",
       "name": {
         "en": "Iraq",
         "ar": "العراق"
